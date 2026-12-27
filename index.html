@@ -121,7 +121,10 @@ h1 strong{color:var(--gold)}
  margin-bottom:25px;
 }
 .hero-highlight{
- display:inline-block;
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:7px;
  background:#ffffff12;
  border:1px solid #ffffff28;
  border-radius:10px;
@@ -133,6 +136,17 @@ h1 strong{color:var(--gold)}
 .hero-highlight.rate{
  background:#d5ae591f;
  border-color:var(--gold);
+ text-decoration:none;
+ transition:.2s;
+ cursor:pointer;
+}
+.hero-highlight.rate:hover{
+ background:#d5ae5938;
+ transform:translateY(-2px);
+}
+.ext-icon{
+ font-size:14px;
+ opacity:.9;
 }
 .actions{display:flex;gap:12px;flex-wrap:wrap}
 .btn{
@@ -203,6 +217,10 @@ h1 strong{color:var(--gold)}
  margin-top:5px;
 }
 .rate-pill{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:8px;
  background:var(--cream);
  border:2px solid var(--gold);
  color:var(--green);
@@ -212,6 +230,13 @@ h1 strong{color:var(--gold)}
  font-weight:900;
  font-size:17px;
  margin:6px 0 14px;
+ text-decoration:none;
+ transition:.2s;
+ cursor:pointer;
+}
+.rate-pill:hover{
+ background:#f0ead6;
+ transform:translateY(-2px);
 }
 .card-divider{border-top:1px dashed var(--border);margin:14px 0}
 .card-points{list-style:none}
@@ -296,7 +321,10 @@ section{padding:75px 0}
 }
 .fee-box h3{font-size:22px}
 .fee-box .rate-highlight{
- display:inline-block;
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:7px;
  margin-top:14px;
  background:#d5ae5926;
  border:1px solid var(--gold);
@@ -305,6 +333,13 @@ section{padding:75px 0}
  border-radius:8px;
  font-weight:800;
  font-size:16px;
+ text-decoration:none;
+ transition:.2s;
+ cursor:pointer;
+}
+.fee-box .rate-highlight:hover{
+ background:#d5ae5940;
+ transform:translateY(-2px);
 }
 .fee-box p{color:#dce9e2;font-size:14px;margin-top:10px}
 .fee-details h2{
@@ -333,6 +368,13 @@ section{padding:75px 0}
  font-weight:700;
  color:var(--green);
 }
+.rate-link{
+ text-decoration:underline;
+ text-decoration-color:var(--gold);
+ text-underline-offset:4px;
+ font-weight:900;
+}
+.rate-link:hover{color:var(--green2)}
 
 .calc-section{
  display:grid;
@@ -504,9 +546,9 @@ footer p{margin:5px 0}
      <div class="hero-highlight">
       <strong>عمولة 2% فقط</strong> — واضحة من البداية!
      </div>
-     <div class="hero-highlight rate">
-      <strong>سعر الصرف وفق Google</strong>
-     </div>
+     <a class="hero-highlight rate" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">
+      <strong>سعر الصرف وفق Google</strong> <span class="ext-icon" aria-hidden="true">↗</span>
+     </a>
     </div>
 
     <div class="actions">
@@ -528,7 +570,9 @@ footer p{margin:5px 0}
      <div class="caption">عمولة واحدة وواضحة</div>
      <div class="small">فقط من المبلغ الذي تدفعه باليورو</div>
     </div>
-    <div class="rate-pill">سعر الصرف وفق Google</div>
+    <a class="rate-pill" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">
+     سعر الصرف وفق Google <span class="ext-icon" aria-hidden="true">↗</span>
+    </a>
     <div class="card-divider"></div>
     <ul class="card-points">
      <li><span class="check">✓</span><span>تسلّم المبلغ <b>باليد في هامبورغ</b></span></li>
@@ -580,14 +624,16 @@ footer p{margin:5px 0}
    <div class="fee-box">
     <div class="number">2%</div>
     <h3>عمولة التحويل فقط</h3>
-    <div class="rate-highlight">سعر الصرف وفق Google</div>
+    <a class="rate-highlight" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">
+     سعر الصرف وفق Google <span class="ext-icon" aria-hidden="true">↗</span>
+    </a>
     <p>نسبة واضحة ومعلنة من البداية.</p>
    </div>
    <div class="fee-details">
     <h2>لا مفاجآت في حساب حوالتك</h2>
     <ul>
      <li><b>العمولة:</b> 2% من المبلغ المدفوع باليورو.</li>
-     <li class="rate-item"><b>سعر الصرف وفق Google:</b> حسب سعر اليورو مقابل الدولار المعروض وقت تأكيد الحوالة.</li>
+     <li class="rate-item"><a class="rate-link" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">سعر الصرف وفق Google ↗</a>: حسب سعر اليورو مقابل الدولار المعروض وقت تأكيد الحوالة.</li>
      <li><b>التسليم:</b> نقداً باليد في هامبورغ.</li>
      <li><b>الاستلام:</b> مباشرة على حساب شام كاش في سوريا.</li>
      <li>نوضح لك المبلغ النهائي قبل إتمام العملية.</li>
@@ -604,7 +650,7 @@ footer p{margin:5px 0}
     <div class="eyebrow">احسب قبل أن تحوّل</div>
     <h2>كم تبلغ عمولة حوالتك؟</h2>
     <p>أدخل المبلغ باليورو، وستظهر لك العمولة البالغة 2% والمبلغ المتبقي بعد خصمها.</p>
-    <p>أما قيمة المبلغ بالدولار، فتُحتسب وفق <strong>سعر الصرف على Google</strong> وقت تأكيد عملية التحويل.</p>
+    <p>أما قيمة المبلغ بالدولار، فتُحتسب وفق <a class="rate-link" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">سعر الصرف على Google ↗</a> وقت تأكيد عملية التحويل.</p>
    </div>
 
    <div class="calculator">
@@ -625,7 +671,7 @@ footer p{margin:5px 0}
       <dd id="net">—</dd>
      </div>
     </div>
-    <p class="calc-note">سعر الصرف وفق Google — يُحدد المبلغ النهائي الذي يصل إلى شام كاش وقت تأكيد الحوالة.</p>
+    <p class="calc-note"><a class="rate-link" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">سعر الصرف وفق Google ↗</a> — يُحدد المبلغ النهائي الذي يصل إلى شام كاش وقت تأكيد الحوالة.</p>
     <p id="calcMsg" role="status"></p>
     <a class="btn btn-green card-btn" id="send" href="#">أرسل المبلغ عبر واتساب</a>
    </div>
@@ -655,7 +701,7 @@ footer p{margin:5px 0}
    </details>
    <details>
     <summary>كيف يتم حساب سعر الصرف؟</summary>
-    <p>نعتمد سعر صرف اليورو مقابل الدولار المعروض على Google وقت تأكيد الحوالة، ونوضح لك المبلغ النهائي قبل التنفيذ.</p>
+    <p>نعتمد سعر صرف اليورو مقابل الدولار المعروض على <a class="rate-link" href="https://www.google.com/search?q=%D9%8A%D9%88%D8%B1%D9%88+%D8%AF%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer">Google ↗</a> وقت تأكيد الحوالة، ونوضح لك المبلغ النهائي قبل التنفيذ.</p>
    </details>
    <details>
     <summary>أين يتم تسليم المبلغ؟</summary>

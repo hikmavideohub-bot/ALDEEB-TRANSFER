@@ -1,13 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALDEEB TRANSFER | سلّم واستلم من ألمانيا إلى سوريا</title>
-<meta name="description" content="ALDEEB TRANSFER - سلّم المبلغ نقداً في هامبورغ واستلم حوالتك مباشرة على شام كاش في سوريا. عمولة 1% فقط.">
+<meta name="description" content="ALDEEB TRANSFER - سلّم المبلغ نقداً في هامبورغ واستلم حوالتك مباشرة على شام كاش في سوريا. عمولة 2% فقط.">
 <meta property="og:title" content="ALDEEB TRANSFER - سلّم واستلم">
-<meta property="og:description" content="حوالات من ألمانيا إلى سوريا عبر شام كاش. عمولة 1% فقط.">
+<meta property="og:description" content="حوالات من ألمانيا إلى سوريا عبر شام كاش. عمولة 2% فقط.">
 <meta property="og:locale" content="ar_AR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -453,7 +452,7 @@ footer p{margin:5px 0}
     </p>
 
     <div class="hero-highlight">
-     <strong>عمولة 1% فقط</strong> — واضحة من البداية!
+     <strong>عمولة 2% فقط</strong> — واضحة من البداية!
     </div>
 
     <div class="actions">
@@ -471,7 +470,7 @@ footer p{margin:5px 0}
    <div class="hero-card">
     <div class="card-label">رسوم التحويل لدينا</div>
     <div class="commission">
-     <div class="number">1%</div>
+     <div class="number">2%</div>
      <div class="caption">عمولة واحدة وواضحة</div>
      <div class="small">فقط من المبلغ الذي تدفعه باليورو</div>
     </div>
@@ -525,14 +524,14 @@ footer p{margin:5px 0}
 
   <div class="fee-section">
    <div class="fee-box">
-    <div class="number">1%</div>
+    <div class="number">2%</div>
     <h3>عمولة التحويل فقط</h3>
     <p>نسبة واضحة ومعلنة من البداية.</p>
    </div>
    <div class="fee-details">
     <h2>لا مفاجآت في حساب حوالتك</h2>
     <ul>
-     <li><b>العمولة:</b> 1% من المبلغ المدفوع باليورو.</li>
+     <li><b>العمولة:</b> 2% من المبلغ المدفوع باليورو.</li>
      <li><b>سعر الصرف:</b> وفق سعر اليورو مقابل الدولار المعروض على Google وقت تأكيد الحوالة.</li>
      <li><b>التسليم:</b> نقداً باليد في هامبورغ.</li>
      <li><b>الاستلام:</b> مباشرة على حساب شام كاش في سوريا.</li>
@@ -549,7 +548,7 @@ footer p{margin:5px 0}
    <div class="calc-info">
     <div class="eyebrow">احسب قبل أن تحوّل</div>
     <h2>كم تبلغ عمولة حوالتك؟</h2>
-    <p>أدخل المبلغ باليورو، وستظهر لك العمولة البالغة 1% والمبلغ المتبقي بعد خصمها.</p>
+    <p>أدخل المبلغ باليورو، وستظهر لك العمولة البالغة 2% والمبلغ المتبقي بعد خصمها.</p>
     <p>أما قيمة المبلغ بالدولار، فتُحتسب وفق سعر Google وقت تأكيد عملية التحويل.</p>
    </div>
 
@@ -563,7 +562,7 @@ footer p{margin:5px 0}
 
     <div class="result" aria-live="polite">
      <div class="result-row">
-      <dt>عمولة التحويل (1%)</dt>
+      <dt>عمولة التحويل (2%)</dt>
       <dd id="fee">—</dd>
      </div>
      <div class="result-row total">
@@ -597,7 +596,7 @@ footer p{margin:5px 0}
    </details>
    <details>
     <summary>كم تبلغ عمولة التحويل؟</summary>
-    <p>العمولة 1% فقط من المبلغ الذي تدفعه باليورو، وتظهر لك قيمتها قبل إتمام العملية.</p>
+    <p>العمولة 2% فقط من المبلغ الذي تدفعه باليورو، وتظهر لك قيمتها قبل إتمام العملية.</p>
    </details>
    <details>
     <summary>كيف يتم حساب سعر الصرف؟</summary>
@@ -686,7 +685,7 @@ function calculate(){
   return;
  }
 
- const fee = Math.round(eur * 100 * 0.01) / 100;
+ const fee = Math.round(eur * 100 * 0.02) / 100;
  const net = Math.round((eur - fee) * 100) / 100;
 
  $("fee").textContent = fmt(fee);
@@ -695,7 +694,7 @@ function calculate(){
 
  $("send").href = link(
   TEXT + "\nالمبلغ المطلوب: " + fmt(eur) +
-  "\nالعمولة (1%): " + fmt(fee) +
+  "\nالعمولة (2%): " + fmt(fee) +
   "\nالمبلغ بعد خصم العمولة: " + fmt(net)
  );
 }

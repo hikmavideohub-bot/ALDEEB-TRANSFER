@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALDEEB TRANSFER | سلّم واستلم من ألمانيا إلى سوريا</title>
-<meta name="description" content="ALDEEB TRANSFER - سلّم المبلغ نقداً في هامبورغ واستلم حوالتك مباشرة على شام كاش في سوريا. عمولة 2% فقط.">
+<meta name="description" content="ALDEEB TRANSFER - سلّم المبلغ نقداً في هامبورغ واستلم حوالتك مباشرة على شام كاش في سوريا. عمولة 2% فقط وسعر الصرف وفق Google.">
 <meta property="og:title" content="ALDEEB TRANSFER - سلّم واستلم">
-<meta property="og:description" content="حوالات من ألمانيا إلى سوريا عبر شام كاش. عمولة 2% فقط.">
+<meta property="og:description" content="حوالات من ألمانيا إلى سوريا عبر شام كاش. عمولة 2% فقط وسعر الصرف وفق Google.">
 <meta property="og:locale" content="ar_AR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,17 +114,26 @@ h1 strong{color:var(--gold)}
  margin:18px 0 25px;
  max-width:560px;
 }
+.hero-badges{
+ display:flex;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-bottom:25px;
+}
 .hero-highlight{
  display:inline-block;
  background:#ffffff12;
  border:1px solid #ffffff28;
  border-radius:10px;
  padding:10px 17px;
- margin-bottom:25px;
  font-size:17px;
  font-weight:700;
 }
 .hero-highlight strong{color:var(--gold)}
+.hero-highlight.rate{
+ background:#d5ae591f;
+ border-color:var(--gold);
+}
 .actions{display:flex;gap:12px;flex-wrap:wrap}
 .btn{
  display:inline-flex;
@@ -174,7 +183,7 @@ h1 strong{color:var(--gold)}
 }
 .commission{
  text-align:center;
- padding:10px 0 20px;
+ padding:10px 0 16px;
 }
 .commission .number{
  color:var(--green);
@@ -192,6 +201,17 @@ h1 strong{color:var(--gold)}
  color:var(--muted);
  font-size:14px;
  margin-top:5px;
+}
+.rate-pill{
+ background:var(--cream);
+ border:2px solid var(--gold);
+ color:var(--green);
+ text-align:center;
+ border-radius:10px;
+ padding:10px 14px;
+ font-weight:900;
+ font-size:17px;
+ margin:6px 0 14px;
 }
 .card-divider{border-top:1px dashed var(--border);margin:14px 0}
 .card-points{list-style:none}
@@ -275,7 +295,18 @@ section{padding:75px 0}
  direction:ltr;
 }
 .fee-box h3{font-size:22px}
-.fee-box p{color:#dce9e2;font-size:14px;margin-top:8px}
+.fee-box .rate-highlight{
+ display:inline-block;
+ margin-top:14px;
+ background:#d5ae5926;
+ border:1px solid var(--gold);
+ color:var(--gold);
+ padding:8px 16px;
+ border-radius:8px;
+ font-weight:800;
+ font-size:16px;
+}
+.fee-box p{color:#dce9e2;font-size:14px;margin-top:10px}
 .fee-details h2{
  color:var(--green);
  font-size:29px;
@@ -293,6 +324,15 @@ section{padding:75px 0}
  margin-left:10px;
 }
 .fee-details b{color:var(--green)}
+.fee-details li.rate-item{
+ background:#e9f2ec;
+ border:1px solid #bfd6c8;
+ border-radius:9px;
+ padding:12px 14px;
+ margin:8px 0;
+ font-weight:700;
+ color:var(--green);
+}
 
 .calc-section{
  display:grid;
@@ -345,8 +385,17 @@ input{
 .result-row:last-child{border:0}
 .result-row dd{direction:ltr;font-weight:900}
 .result-row.total{color:var(--green);font-size:19px}
-.calc-note{font-size:13px;color:var(--muted);margin-top:12px}
-#calcMsg{color:#a34835;min-height:22px;font-size:13px}
+.calc-note{
+ font-size:14px;
+ color:var(--green);
+ background:#e9f2ec;
+ border-right:4px solid var(--gold);
+ padding:9px 12px;
+ border-radius:6px;
+ margin-top:12px;
+ font-weight:700;
+}
+#calcMsg{color:#a34835;min-height:22px;font-size:13px;margin-top:6px}
 
 .faq-list{max-width:800px;margin:auto}
 details{border-bottom:1px solid var(--border)}
@@ -418,7 +467,7 @@ footer p{margin:5px 0}
  nav{flex-direction:column}
  nav ul{gap:15px}
  .btn{width:100%}
- .hero-highlight{font-size:15px}
+ .hero-highlight{font-size:15px;width:100%;text-align:center}
  .hero-card,.calculator{padding:22px}
  .float{left:10px;bottom:10px}
 }
@@ -451,8 +500,13 @@ footer p{margin:5px 0}
      سلّم المبلغ نقداً باليد في هامبورغ، ونحن نتولى إرسال حوالتك مباشرة إلى حسابك على شام كاش في سوريا.
     </p>
 
-    <div class="hero-highlight">
-     <strong>عمولة 2% فقط</strong> — واضحة من البداية!
+    <div class="hero-badges">
+     <div class="hero-highlight">
+      <strong>عمولة 2% فقط</strong> — واضحة من البداية!
+     </div>
+     <div class="hero-highlight rate">
+      <strong>سعر الصرف وفق Google</strong>
+     </div>
     </div>
 
     <div class="actions">
@@ -474,11 +528,11 @@ footer p{margin:5px 0}
      <div class="caption">عمولة واحدة وواضحة</div>
      <div class="small">فقط من المبلغ الذي تدفعه باليورو</div>
     </div>
+    <div class="rate-pill">سعر الصرف وفق Google</div>
     <div class="card-divider"></div>
     <ul class="card-points">
      <li><span class="check">✓</span><span>تسلّم المبلغ <b>باليد في هامبورغ</b></span></li>
      <li><span class="check">✓</span><span>نرسل حوالتك إلى <b>شام كاش</b></span></li>
-     <li><span class="check">✓</span><span>سعر الصرف وفق <b>Google</b></span></li>
      <li><span class="check">✓</span><span>توضيح التفاصيل قبل تأكيد العملية</span></li>
     </ul>
     <a class="btn btn-green card-btn wa" href="#">ابدأ التحويل عبر واتساب</a>
@@ -526,13 +580,14 @@ footer p{margin:5px 0}
    <div class="fee-box">
     <div class="number">2%</div>
     <h3>عمولة التحويل فقط</h3>
+    <div class="rate-highlight">سعر الصرف وفق Google</div>
     <p>نسبة واضحة ومعلنة من البداية.</p>
    </div>
    <div class="fee-details">
     <h2>لا مفاجآت في حساب حوالتك</h2>
     <ul>
      <li><b>العمولة:</b> 2% من المبلغ المدفوع باليورو.</li>
-     <li><b>سعر الصرف:</b> وفق سعر اليورو مقابل الدولار المعروض على Google وقت تأكيد الحوالة.</li>
+     <li class="rate-item"><b>سعر الصرف وفق Google:</b> حسب سعر اليورو مقابل الدولار المعروض وقت تأكيد الحوالة.</li>
      <li><b>التسليم:</b> نقداً باليد في هامبورغ.</li>
      <li><b>الاستلام:</b> مباشرة على حساب شام كاش في سوريا.</li>
      <li>نوضح لك المبلغ النهائي قبل إتمام العملية.</li>
@@ -549,7 +604,7 @@ footer p{margin:5px 0}
     <div class="eyebrow">احسب قبل أن تحوّل</div>
     <h2>كم تبلغ عمولة حوالتك؟</h2>
     <p>أدخل المبلغ باليورو، وستظهر لك العمولة البالغة 2% والمبلغ المتبقي بعد خصمها.</p>
-    <p>أما قيمة المبلغ بالدولار، فتُحتسب وفق سعر Google وقت تأكيد عملية التحويل.</p>
+    <p>أما قيمة المبلغ بالدولار، فتُحتسب وفق <strong>سعر الصرف على Google</strong> وقت تأكيد عملية التحويل.</p>
    </div>
 
    <div class="calculator">
@@ -570,7 +625,7 @@ footer p{margin:5px 0}
       <dd id="net">—</dd>
      </div>
     </div>
-    <p class="calc-note">يُحدد المبلغ النهائي الذي يصل إلى شام كاش وفق سعر صرف Google وقت تأكيد الحوالة.</p>
+    <p class="calc-note">سعر الصرف وفق Google — يُحدد المبلغ النهائي الذي يصل إلى شام كاش وقت تأكيد الحوالة.</p>
     <p id="calcMsg" role="status"></p>
     <a class="btn btn-green card-btn" id="send" href="#">أرسل المبلغ عبر واتساب</a>
    </div>
